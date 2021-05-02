@@ -1,2 +1,2 @@
-Welcome to the VolumeAIBot wiki!
-Instructions on how to set up and how to modify, more coming soon.
+# Volume AI Unity Avatar
+This is a Unity project that converts strings into TTS and displays it on a virtual Avatar in VR and on Desktop. It is as modular and as flexible as possible so that users can expand it by implementing their own TTS, dialogue systems, avatars, ect. The default character used in this project was supplied by Volume AI, which I named Bartholomew. There are two characters avaialble with the project, but more can be added and set up with relative ease. 
