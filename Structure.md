@@ -1,0 +1,1 @@
+Structure of the project, how things are designed to fit together
