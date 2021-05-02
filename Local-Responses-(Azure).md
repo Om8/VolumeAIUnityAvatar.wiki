@@ -1,0 +1,1 @@
+How to create local responses using Azure, and a way to adjust what platform or voice you are using.
