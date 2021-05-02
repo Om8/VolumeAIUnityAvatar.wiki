@@ -1,0 +1,1 @@
+# How to setup the project to begin working
