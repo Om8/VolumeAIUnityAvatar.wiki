@@ -1,0 +1,1 @@
+How to quickly set up the project
