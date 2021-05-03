@@ -6,6 +6,7 @@ The avatar uses OVR Lip sync to convert the voice into visemes that are then dis
 # Requirements
 To get full functionality from this project, you are going to need the following:  
 * Unity 2019.4.21f1 (LTS)  
+* Visual Studio
 * A Watson subscription or trial  
 * Azure subscription or trial (optional)  
 * 3D character with morph targets/blend shapes  
