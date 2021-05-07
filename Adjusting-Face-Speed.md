@@ -6,7 +6,7 @@ Locate the **OVR Lip Sync Context Morph Target** script in your Azure or Watson 
 ![alt text](https://i.imgur.com/ffXFzQR.png)
 
 ## Face
-Inside of the main parent of the avatar, there should be a script called **Set Face Shapes**, this script will have a **lerp speed** variable. Adjusting this variable will allow the speed that the face values lerp to be changed. The higher the value the snappier the face poses will transition.
+Inside of the main parent of the avatar, there should be a script called **Set Face Shapes**, this script will have a **lerp speed** variable. Adjusting this variable will allow the speed that the face values lerp to be changed. The higher the value the snappier the face poses will transition.  
 ![alt text]( https://i.imgur.com/oUgTWlW.png)
 
 ## Eyes and Head
