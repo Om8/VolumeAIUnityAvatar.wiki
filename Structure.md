@@ -13,7 +13,7 @@ When a request is made from the voice input it calls an external [dialogue tree 
 
 ## Voice Output
 The [audio output script]( https://github.com/Om8/VolumeAIUnityAvatar/wiki/Audio-Output) in the two examples that are currently in the project are paired with the OVR lip sync scripts. The voice output requires an audio source component, which is also connected to the OVR lip sync scripts. The only event for the audio output script is the finished talking event, this happens once the bot has finished speaking. It calls the face shape script to reset the face emotion that may have been set by the tone checker, as well as the body language. It then goes and calls the voice input script to allow it to talk again, as voice input was disabled once the message had been sent to the understanding module. This completes the audio in and out loop.  
-![alt text]( https://i.imgur.com/rOCLsHF.png)
+![alt text](https://i.imgur.com/ZNPHDx9.png)
 
 ## Tone and Emotion
 The [tone checker]( https://github.com/Om8/VolumeAIUnityAvatar/wiki/Tone) gets a string input and outputs one of seven tones, this is done by using [Watsons tone analyser]( https://www.ibm.com/watson/services/tone-analyzer/). From here the tone is sent to the face and body to adjust the visual attitude of the avatar.  
