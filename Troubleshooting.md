@@ -17,3 +17,7 @@ Try focusing the play window or try build it.
 
 ## Lip sync not working when building (Very common)
 Make sure you are building Windows 64 bit, lip sync does not work for 86/32 bit. 
+
+## Autofill error (Common)
+You may see this error pop up when trying to autofill your events, this can be sorted by saving before trying to autofill.
+![alt text](https://i.imgur.com/NUDqDir.png)
