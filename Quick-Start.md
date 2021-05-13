@@ -32,6 +32,6 @@ Once you have either enabled or disabled VR, you will need to enable/disable the
 ![alt text]( https://i.imgur.com/UxmoUl4.png)  
 
 ## Video Walkthrough 
-A very quick walkthrough of how to set up a character.
+A very quick walkthrough of how to set up a character.  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/IVsnARVwM0o/0.jpg)](https://www.youtube.com/watch?v=IVsnARVwM0o)
 
