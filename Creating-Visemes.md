@@ -1,4 +1,5 @@
 To start editing visemes you will need to have a **Face Position List** component and a **Skinned Mesh Renderer** component. This is for deforming the face and saving the positions. The editor window will have to be open to access the saving button.
+Visemes are mouth shapes, [Oculus Lip Sync]( https://developer.oculus.com/documentation/unity/audio-ovrlipsync-viseme-reference) has 15 visemes. 
 ## Creating Visemes
 In the editor window, select the viseme that you wish to edit, once you have selected it, the mesh should change to the current saved state of that viseme.  
 ![alt text](https://i.imgur.com/80WW5mk.png)  
