@@ -6,7 +6,7 @@ The default scene for demonstration is the environment scene (probably going to 
 ![alt text](https://i.imgur.com/0CwPhkv.png)  
 * Drag and drop the mesh with face blend shapes into the scene.  
 ![alt text]( https://i.imgur.com/vANJdA8.gif)  
-* Add lighting an environment.  
+* Add lighting and environment.  
 * Add the components that will control the avatar and connect with your chosen API. To do this, select the root of your character and press “Generate Body Components”, next add one of the choices of voice in, voice out, understanding, tone, and local responses.  
 ![alt text]( https://i.imgur.com/O0h8haM.gif)  
 * Once all of the components are in the scene, **save the scene** and then press the auto fill button in the Volume AI menu. This will connect the components together using Unity Events.  
