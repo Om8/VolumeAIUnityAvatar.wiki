@@ -4,19 +4,20 @@ The default scene for demonstration is the environment scene (probably going to 
 ## Creating a new character  
 * Create a new scene.   
 ![alt text](https://i.imgur.com/0CwPhkv.png)  
-* Drag and drop the mesh with blend shapes into the scene.  
+* Drag and drop the mesh with face blend shapes into the scene.  
 ![alt text]( https://i.imgur.com/vANJdA8.gif)  
-* Add lighting and environment.  
-* Add all components in drop down menu.    
+* Add lighting an environment.  
+* Add the components that will control the avatar and connect with your chosen API. To do this, select the root of your character and press “Generate Body Components”, next add one of the choices of voice in, voice out, understanding, tone, and local responses.  
 ![alt text]( https://i.imgur.com/O0h8haM.gif)  
-* Quick fill the events when all components are in the scene, or manually fill them.  
-![alt text]( https://i.imgur.com/6lwFpij.gif)  
-* Fill out API keys and adjust values.    
+* Once all of the components are in the scene, press the auto fill button in the Volume AI menu. This will connect the components together using Unity Events.  
+![alt text]( https://i.imgur.com/6lwFpij.gif)
+* In each of the components (Watson and Azure TTS), you will need to fill out the API keys.    
 ![alt text]( https://i.imgur.com/HQr6OJp.gif)  
-* Create visemes.   
+* [Create/adjust avatar visemes (mouth shapes).]( https://github.com/Om8/VolumeAIUnityAvatar/wiki/Creating-Visemes)   
 ![alt text]( https://i.imgur.com/Z55Uuz8.gif)  
-* Adjust lerping values to fit the needs of your character.  
+* Adjusting the lerping values changes the speed of the mouth and face of the avatar.  
 ![alt text]( https://i.imgur.com/OFoxCKs.gif)  
+
 
 
 ## Using the already existing characters
