@@ -9,7 +9,7 @@ The default scene for demonstration is the environment scene (probably going to 
 * Add lighting an environment.  
 * Add the components that will control the avatar and connect with your chosen API. To do this, select the root of your character and press “Generate Body Components”, next add one of the choices of voice in, voice out, understanding, tone, and local responses.  
 ![alt text]( https://i.imgur.com/O0h8haM.gif)  
-* Once all of the components are in the scene, press the auto fill button in the Volume AI menu. This will connect the components together using Unity Events.  
+* Once all of the components are in the scene, **save the scene** and then press the auto fill button in the Volume AI menu. This will connect the components together using Unity Events.  
 ![alt text]( https://i.imgur.com/6lwFpij.gif)
 * In each of the components (Watson and Azure TTS), you will need to fill out the API keys.    
 ![alt text]( https://i.imgur.com/HQr6OJp.gif)  
@@ -32,5 +32,6 @@ Once you have either enabled or disabled VR, you will need to enable/disable the
 ![alt text]( https://i.imgur.com/UxmoUl4.png)  
 
 ## Video Walkthrough 
+A very quick walkthrough of how to set up a character.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/IVsnARVwM0o/0.jpg)](https://www.youtube.com/watch?v=IVsnARVwM0o)
 
